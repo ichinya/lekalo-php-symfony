@@ -1,6 +1,6 @@
 {
-  "runtime": "gh/ichinya/lekalo-php#16e90e4e7b56cc42395372684338716c1670bd8b",
-  "path": "src/Controller/HealthController.php",
-  "valid": "<?php use Symfony\\Component\\Routing\\Attribute\\Route; final class C { #[Route('/health', methods: ['GET'])] public function index() {} }",
-  "invalid": "<?php final class C { public function index() {} }"
+  "runtime": "gh/ichinya/lekalo-php#532ddd771ab8dd92fe25aa89ab7d707f43f948df",
+  "path": "src/Controller/ApiController.php",
+  "valid": "<?php namespace App\\Controller; use Symfony\\Component\\Routing\\Attribute\\Route; final class ApiController { public function __construct(private string $tag) {} #[Route('/health', name: 'api_health')] public function health(): array { return ['ok' => true]; } private function helper(): void {} }",
+  "invalid": "<?php namespace App\\Controller; final class ApiController { public function health(): array { return []; } }"
 }
